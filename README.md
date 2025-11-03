@@ -49,7 +49,7 @@ lib/
     └── provider_states/            # Provider state classes
 ├── screens/                        # UI screens
     └── widgets/                    # Reusable UI components
-└── core/                           # API & Storage services
+└── services/                       # API & Storage services
 ```
 
 ## Requirements
