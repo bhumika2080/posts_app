@@ -4,13 +4,57 @@ A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+A Flutter application demonstrating posts management with state management, API integration, local caching, and form validation.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 📝 Fetch and display posts from JSONPlaceholder API
+- ✏️ Edit post title and body
+- 💾 Local data caching with Flutter Secure Storage
+- 🔄 Pull-to-refresh functionality
+- ✅ Real-time form validation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+
+- Flutter 3.27.2
+- Riverpod (State Management)
+- Dio (HTTP Client)
+- Flutter Secure Storage
+
+## Getting Started
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/bhumika2080/posts_app.git
+   cd posts_app
+   ```
+
+2. **Install dependencies**
+   ```bash
+   flutter pub get
+   ```
+
+3. **Run the app**
+   ```bash
+   flutter run
+   ```
+
+## Project Structure
+
+```
+lib/
+├── core/                           # Utilities & validators
+├── models/                         # Data models
+├── providers/                      # Riverpod state management
+    └── provider_states/            # Provider state classes
+├── screens/                        # UI screens
+    └── widgets/                    # Reusable UI components
+└── core/                           # API & Storage services
+```
+
+## Requirements
+
+- Flutter SDK: 3.27.2+
+- Dart: 3.6.1+
+- Android: Min SDK 23
+- iOS: Min version 12.0
